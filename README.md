@@ -60,7 +60,7 @@ steps:
   - uses: actions/setup-node@v4
     with:
       node-version: '22'
-  - uses: jtzoinvestments/shopify-subscription-revision-replay@v1
+  - uses: jtzoinvestments/shopify-subscription-revision-replay@main
     with:
       adapter: ./test/my-adapter.mjs
 ```
