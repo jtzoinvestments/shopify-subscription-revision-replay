@@ -97,7 +97,7 @@ The example handler above fails 14 of the 15. A second example, "the latest deli
 wins," has no ID comparison at all and still fails 10. R15 is why: every ID in it increases
 normally.
 
-**Get the full pack:** checkout opens this week. Watch this repository to hear when.
+**Get the full pack ($19):** https://530441057134.gumroad.com/l/qhrhpm
 
 One payment, instant download, same runner and adapter you already wired up.
 
