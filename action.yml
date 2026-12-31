@@ -1,0 +1,26 @@
+name: Shopify Subscription Revision Replay
+description: Replay January 2027 revision ID webhook sequences against your subscription handler, offline.
+branding:
+  icon: repeat
+  color: green
+inputs:
+  adapter:
+    description: Path to your adapter module (exports createApp).
+    required: true
+  scenarios:
+    description: Path to a scenarios module. Defaults to the three free scenarios.
+    required: false
+    default: ''
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        ADAPTER: ${{ inputs.adapter }}
+        SCENARIOS: ${{ inputs.scenarios }}
+      run: |
+        if [ -n "$SCENARIOS" ]; then
+          node "${{ github.action_path }}/replay.mjs" --adapter "$ADAPTER" --scenarios "$SCENARIOS"
+        else
+          node "${{ github.action_path }}/replay.mjs" --adapter "$ADAPTER"
+        fi
