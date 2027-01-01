@@ -75,7 +75,7 @@ steps:
 
 ## The full pack: 15 scenarios, $19
 
-The full pack adds the 11 sequences that are harder to think of and worse to meet in
+The full pack adds the 12 sequences that are harder to think of and worse to meet in
 production, plus a reference handler that passes all 15.
 
 | ID | Sequence |
