@@ -121,6 +121,13 @@ One payment, instant download, same runner and adapter you already wired up.
 - Passing is evidence, not proof. Keep reading the contract with `subscriptionContract`
   and `updatedAt` as Shopify recommends.
 
+## How far this has been tested
+
+- The free runner and the 15-scenario pack run against three handlers: a reference handler (passes 15 of 15), a "highest revision wins" handler (fails 14) and a "latest delivery wins" handler (fails 10).
+- The behaviors come from Shopify's own words, quoted above and linked under Sources. The payloads are synthetic and built to those statements.
+- Not yet run against another team's production handler, and nobody outside this repository has reported results. If you run it, open an issue with what you saw, pass or fail.
+- Shopify does not let you turn the new ID behavior on early, so no test here comes from a live store.
+
 ## Sources
 
 - Shopify docs, About subscription contracts: https://shopify.dev/docs/apps/build/purchase-options/subscriptions/contracts
